@@ -83,6 +83,7 @@ Contributions welcome! Please follow the [contributing guidelines](https://githu
 Research datasets and collections with broad agricultural applications.
 
 - [Agriculture Datasets Collection](https://lacunafund.org/datasets/agriculture/) - Curated collection of machine learning datasets specifically designed to address food security challenges in developing regions.
+- [AI Science Tracker](https://aisciencetracker.org/) - CC BY 4.0 catalog of AI-enabled scientific results, including crop and plant science studies, with source paper, date and evidence level; CSV/JSON downloads.
 - [CEAOD](https://ceaod.github.io/) - Controlled Environment Agriculture Open Data repository providing standardized datasets for greenhouse and indoor farming research with data analysis tools.
 - [CropHarvest](https://github.com/nasaharvest/cropharvest) - Open source remote sensing dataset for global crop type mapping with 95,186 labeled datapoints from satellite imagery, supporting machine learning research for food security.
 - [CWFID](https://github.com/cwfid/dataset) - Dataset comprising field images, vegetation segmentation masks and crop/weed plant type annotations.
