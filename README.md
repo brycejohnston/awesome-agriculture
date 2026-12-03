@@ -127,6 +127,7 @@ Country and location-specific reference data for markets, land records, and grow
 - [FoodOn](https://github.com/FoodOntology/foodon) - Open ontology for food, food sources and food processing.
 - [ISO-15143-3-API-OAuth2-CSharp-Example](https://github.com/JohnDeere/ISO-15143-3-API-OAuth2-CSharp-Example) - C# example for the John Deere ISO 15143-3 machine data API.
 - [Open Ag Data Alliance](https://github.com/oada) - OADA is an open project designed to bring interoperability, security, and privacy to agricultural data.
+- [Open Food Facts Nutrition and Barcodes MCP](https://github.com/theluckystrike/open-food-facts-nutrition-barcodes-mcp) - Remote MCP server exposing Open Food Facts barcode lookup, nutrition grades, ingredients, and allergen metadata for AI agents without an API key.
 - [Open Agri Common Semantic Model (OCSM)](https://github.com/agstack/OpenAgri-OCSM) - Ontology reusing existing standards to support semantic interoperability across smart farming solutions.
 - [Open-Agriculture](https://github.com/Open-Agriculture) - Free and open source ISOBUS (ISO 11783) tools, including the AgIsoStack++ library, a Virtual Terminal, a DDOP editor and a VT object pool designer.
 - [OpenTeam](https://openteam.community/) - Open Technology Ecosystem for Agricultural Management
