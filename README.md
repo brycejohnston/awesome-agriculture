@@ -161,6 +161,7 @@ Country and location-specific reference data for markets, land records, and grow
 ### GIS Platforms
 
 - [AI Segmentation by TerraLab](https://github.com/TerraLabAI/QGIS_AI-Segmentation) - QGIS imagery segmentation plugin with local interactive processing and optional hosted processing with free-tier limits.
+- [Lurra](https://igoitz13.github.io/lurra/) - Free browser-based report for any rural plot (Spanish cadastral reference or a polygon drawn on the map): land use, flood zones, Natura 2000, slope, ten-year climate, suitable crops and Sentinel-2 vegetation. 43 languages, no sign-up.
 - [QGIS](https://qgis.org) - QGIS is a free, open source, cross platform (lin/win/mac) geographical information system.
 
 ### Shapefiles
