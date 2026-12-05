@@ -4,7 +4,7 @@
 
 [Agriculture](https://en.wikipedia.org/wiki/Agriculture) is the science and art of cultivating plants and livestock for food and materials.
 
-Contributions welcome! Please follow the [contributing guidelines](https://github.com/brycejohnston/awesome-agriculture/blob/master/contributing.md).
+Contributions welcome! Please follow the [contributing guidelines](https://github.com/growingdatafoundation/awesome-agriculture/blob/master/contributing.md).
 
 ## Contents
 
