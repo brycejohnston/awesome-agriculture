@@ -1,6 +1,6 @@
-# Hugo site for https://awesome-agriculture.growingdatafoundation.org/
+# Hugo site for https://awesome-agriculture.gdf.org.au/
 # README.md is the single source of truth; it is mounted as the home page.
-baseURL = "https://awesome-agriculture.growingdatafoundation.org/"
+baseURL = "https://awesome-agriculture.gdf.org.au/"
 locale = "en-AU"
 title = "Awesome Agriculture"
 disableKinds = ["taxonomy", "term", "RSS", "section", "page"]
@@ -8,7 +8,7 @@ enableRobotsTXT = true
 
 [params]
   description = "A curated list of awesome open source technology for agriculture, farming, and gardening."
-  repo = "https://github.com/brycejohnston/awesome-agriculture"
+  repo = "https://github.com/growingdatafoundation/awesome-agriculture"
   org = "Growing Data Foundation"
   orgURL = "https://gdf.org.au/"
   # Links that are not list entries and should not get activity or licence info.
@@ -17,6 +17,7 @@ enableRobotsTXT = true
     "https://awesome.re",
     "https://en.wikipedia.org/wiki/Agriculture",
     "https://doi.org/10.5061/dryad.4b8gtht99",
+    "https://doi.org/10.25739/tq5e-ak26",
     "https://app.globus.org/file-manager?origin_id=e8feaff4-96cd-11ea-bf90-0e6cccbb0103&origin_path=%2F",
     "https://creativecommons.org/publicdomain/zero/1.0",
   ]
