@@ -206,6 +206,7 @@ Software for moving food beyond the farm gate: farmer marketplaces, food co-ops,
 - [Foodsoft](https://github.com/foodcoops/foodsoft) - Ordering, accounting and member management for non-profit food co-ops.
 - [Juntagrico](https://github.com/juntagrico/juntagrico) - Management platform for community-supported agriculture: memberships, shares, deliveries and work shifts.
 - [Karrot](https://codeberg.org/karrot/karrot-frontend) - Organising tool for grassroots groups that save and share food.
+- [Open Food Facts](https://github.com/openfoodfacts/openfoodfacts-server) - Collaborative open database of food products worldwide, with ingredients, nutrition and allergen data under ODbL and a free read API.
 - [Open Food Network](https://github.com/openfoodfoundation/openfoodnetwork) - Online marketplace for farmers and food hubs to sell directly to eaters.
 - [OpenOlitor](https://github.com/OpenOlitor/openolitor-server) - Administration software for community-supported agriculture initiatives.
 - [Teikei](https://github.com/teikei/teikei) - Map platform connecting consumers with community-supported agriculture (CSA) farms.
