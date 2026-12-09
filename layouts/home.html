@@ -34,7 +34,8 @@
   </aside>
 
   <main id="list" class="content">
-    {{ .Content }}
+    {{- /* The README's "Browse the list … at awesome-agriculture.gdf.org.au" line points GitHub readers here; drop it on the site itself. */}}
+    {{ .Content | replaceRE `(?s)<p><strong>Browse the list .*?</strong></p>\s*` "" | safeHTML }}
   </main>
 </div>
 
