@@ -2,6 +2,8 @@
 
 > A curated list of awesome open source technology for agriculture, farming, and gardening.
 
+**Browse the list with search, activity and licence badges at [awesome-agriculture.gdf.org.au](https://awesome-agriculture.gdf.org.au/).**
+
 [Agriculture](https://en.wikipedia.org/wiki/Agriculture) is the science and art of cultivating plants and livestock for food and materials.
 
 Contributions welcome! Please follow the [contributing guidelines](https://github.com/growingdatafoundation/awesome-agriculture/blob/master/contributing.md).
