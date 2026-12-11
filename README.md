@@ -101,6 +101,10 @@ Research datasets and collections with broad agricultural applications.
 
 Country and location-specific reference data for markets, land records, and growing conditions.
 
+#### Brazil
+
+- [Brazil Agro IBGE Rankings](https://github.com/codeaustral-oss/brazil-agro-ibge-rankings) - Brazilian state-level agricultural production rankings (soybeans, corn, sugarcane, coffee, cotton, rice, beans, orange, wheat, cassava) and harvest calendars derived from IBGE PAM and CONAB, as MIT JSON and CSV.
+
 #### India
 
 - [India Agri Export Price Index](https://nidhi-bhai.github.io/india-agri-export-prices/) - Weekly reference prices for Indian agri exports (USD/kg from UN Comtrade, INR/quintal mandi prices from Agmarknet) with sources, an append-only history and CSV/JSON downloads.
